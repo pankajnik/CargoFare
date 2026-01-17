@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Local environment variables
+.env
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
